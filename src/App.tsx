@@ -37,7 +37,7 @@ export function App() {
       name: 'Career Path Helper — AI Career Guidance Platform',
       stack: 'Python · Gemini API · RAG · PHP · MariaDB',
       description: 'AI career-guidance platform integrating the Google Gemini API with Retrieval-Augmented Generation (RAG) grounded in structured career and course reference records.',
-      link: 'https://github.com/yohaneeeE/eMentor',
+      link: 'https://github.com/yohaneeeE/CaSco',
     },
   ];
 
@@ -57,24 +57,27 @@ export function App() {
 
       <main className="container" id="top">
         <section className="hero" style={{ borderTop: 'none' }}>
-          <span className="hero-badge">Available for AI &amp; Fullstack Roles</span>
-          <h1>Christian John M. Amor</h1>
-          <h2>AI Engineer &amp; Fullstack Developer</h2>
-          <p>
-            Fresh B.Sc. IT graduate with freelance client work since 2025 — shipping AI career-guidance platforms on the Gemini API,
-            tutorial center management systems, and automated n8n workflows from schema to cloud deployment.
-          </p>
-          <div className="btn-row">
-            <a className="btn primary" href="mailto:amorchristianjohn30@gmail.com">
-              <Mail size={16} /> Email Me
-            </a>
-            <a className="btn" href="https://github.com/yohaneeeE" target="_blank" rel="noreferrer">
-              <Github size={16} /> GitHub
-            </a>
-            <span className="btn">
-              <MapPin size={16} /> Bulacan, Philippines
-            </span>
+          <div className="hero-content">
+            <span className="hero-badge">Available for AI &amp; Fullstack Roles</span>
+            <h1>Christian John M. Amor</h1>
+            <h2>AI Engineer &amp; Fullstack Developer</h2>
+            <p>
+              Fresh B.Sc. IT graduate with freelance client work since 2025 — shipping AI career-guidance platforms on the Gemini API,
+              tutorial center management systems, and automated n8n workflows from schema to cloud deployment.
+            </p>
+            <div className="btn-row">
+              <a className="btn primary" href="mailto:amorchristianjohn30@gmail.com">
+                <Mail size={16} /> Email Me
+              </a>
+              <a className="btn" href="https://github.com/yohaneeeE" target="_blank" rel="noreferrer">
+                <Github size={16} /> GitHub
+              </a>
+              <span className="btn">
+                <MapPin size={16} /> Bulacan, Philippines
+              </span>
+            </div>
           </div>
+          <img src="/profile.png" alt="Christian John M. Amor" className="profile-img" />
         </section>
 
         <section id="skills">
