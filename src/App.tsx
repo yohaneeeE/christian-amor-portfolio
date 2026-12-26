@@ -31,13 +31,13 @@ export function App() {
       name: 'Google Sheets Sales Dashboard & Automated Email Reports',
       stack: 'React · TypeScript · Vite · Google Sheets API · n8n · Docker',
       description: 'Live sales dashboard with KPI cards, search, status filters, 60-second data refreshes, and a scheduled n8n workflow that sends formatted HTML email reports via Gmail/SMTP.',
-      link: 'https://github.com/yohaneeeE',
+      link: 'https://web-one-iota-59.vercel.app/',
     },
     {
       name: 'Career Path Helper — AI Career Guidance Platform',
       stack: 'Python · Gemini API · RAG · PHP · MariaDB',
       description: 'AI career-guidance platform integrating the Google Gemini API with Retrieval-Augmented Generation (RAG) grounded in structured career and course reference records.',
-      link: 'https://github.com/yohaneeeE',
+      link: 'https://github.com/yohaneeeE/eMentor',
     },
   ];
 
