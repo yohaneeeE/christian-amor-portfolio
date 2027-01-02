@@ -41,8 +41,8 @@ export function App() {
     },
     {
       name: 'YTR B&B — Campus Events & Registration System',
-      stack: 'React · Vite · Google Sheets CSV · Apps Script · n8n · Vercel',
-      description: 'Campus events calendar and QR-enabled registration platform for Youth on the Rock Bustos & Baliwag, with automated Apps Script emails and campus leader notifications.',
+      stack: 'React · Vite · Google Sheets CSV · Apps Script · Vercel',
+      description: 'Campus events calendar, QR-enabled registration, and live accomplished events tracker (registered & first-timer counts) for Youth on the Rock Bustos & Baliwag, with branded HTML confirmation emails and scheduled 7/3/1-day leader reminders.',
       link: 'https://campus-events-beta-five.vercel.app/',
     },
     {
