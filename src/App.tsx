@@ -39,6 +39,12 @@ export function App() {
       description: 'AI career-guidance platform integrating the Google Gemini API with Retrieval-Augmented Generation (RAG) grounded in structured career and course reference records.',
       link: 'https://github.com/yohaneeeE/CaSco',
     },
+    {
+      name: 'YTR B&B — Campus Events & Registration System',
+      stack: 'React · Vite · Google Sheets CSV · Apps Script · n8n · Vercel',
+      description: 'Campus events calendar and QR-enabled registration platform for Youth on the Rock Bustos & Baliwag, with automated Apps Script emails and campus leader notifications.',
+      link: 'https://campus-events-beta-five.vercel.app/',
+    },
   ];
 
   return (
