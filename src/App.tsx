@@ -45,6 +45,12 @@ export function App() {
       description: 'Campus events calendar and QR-enabled registration platform for Youth on the Rock Bustos & Baliwag, with automated Apps Script emails and campus leader notifications.',
       link: 'https://campus-events-beta-five.vercel.app/',
     },
+    {
+      name: 'DSG Construction Inc. — Corporate Website & Admin Portal',
+      stack: 'HTML · CSS · JavaScript · Supabase · Netlify',
+      description: 'Modern corporate website for DSG Construction Inc. featuring live visit/project/review stats, project showcase, testimonials, contact flow, and an admin management portal.',
+      link: 'https://eloquent-jelly-fe2147.netlify.app/',
+    },
   ];
 
   return (
